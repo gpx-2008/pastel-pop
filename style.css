@@ -1,0 +1,240 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Pacifico&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(
+        135deg,
+        #fff0f5,
+        #f1eaff,
+        #e9f8f0
+    );
+
+    font-family: 'Nunito', sans-serif;
+    color: #765c80;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 25px;
+}
+
+.game-container {
+    width: 100%;
+    max-width: 900px;
+    background: rgba(255, 255, 255, 0.75);
+    border: 2px solid white;
+    border-radius: 28px;
+
+    padding: 25px;
+
+    box-shadow: 0 15px 45px rgba(180, 145, 190, 0.15);
+}
+
+.game-header {
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+.game-header h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: 42px;
+    color: #df8eae;
+}
+
+.game-header p {
+    color: #a58baa;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* Scoreboard */
+
+.scoreboard {
+    display: flex;
+    justify-content: space-around;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.stat {
+    background: #fff4f8;
+    border: 1px solid #f5dce8;
+    border-radius: 16px;
+
+    flex: 1;
+    padding: 12px;
+    text-align: center;
+}
+
+.stat span {
+    display: block;
+    font-size: 12px;
+    font-weight: 800;
+    color: #b38ba8;
+}
+
+.stat strong {
+    display: block;
+    font-size: 23px;
+    color: #d989aa;
+    margin-top: 4px;
+}
+
+/* Game Canvas */
+
+.game-area {
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+    border: 3px solid #f3dce9;
+    background: #fffafd;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #fffafd;
+}
+
+/* Start, pause and end screens */
+
+.overlay {
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: rgba(255, 240, 248, 0.88);
+    z-index: 5;
+    padding: 15px;
+}
+
+.overlay-card {
+    text-align: center;
+    background: white;
+
+    border: 2px solid #f5d9e8;
+    border-radius: 25px;
+
+    padding: 30px;
+    max-width: 390px;
+    width: 100%;
+
+    box-shadow: 0 10px 30px rgba(180, 145, 190, 0.15);
+}
+
+.overlay-card h2 {
+    font-family: 'Pacifico', cursive;
+    font-size: 25px;
+    color: #dc91b1;
+    margin-bottom: 12px;
+}
+
+.overlay-card p {
+    color: #a38baa;
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+
+    font-family: 'Nunito', sans-serif;
+    font-size: 15px;
+    font-weight: 800;
+
+    background: #edacc8;
+    color: white;
+
+    padding: 12px 25px;
+    border-radius: 30px;
+
+    box-shadow: 0 5px 0 #d88eae;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.04);
+}
+
+button:active {
+    transform: translateY(3px);
+    box-shadow: none;
+}
+
+.instructions {
+    margin-top: 20px;
+    margin-bottom: 0 !important;
+    font-size: 12px !important;
+}
+
+/* Controls */
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.controls button {
+    background: #c4b0e8;
+    box-shadow: 0 5px 0 #a795cf;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    color: #b49bb6;
+    font-size: 12px;
+    margin-top: 25px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+@media (max-width: 600px) {
+    .game-container {
+        padding: 12px;
+    }
+
+    .game-header h1 {
+        font-size: 32px;
+    }
+
+    .scoreboard {
+        gap: 6px;
+    }
+
+    .stat {
+        padding: 9px 4px;
+    }
+
+    .stat span {
+        font-size: 10px;
+    }
+
+    .controls {
+        gap: 8px;
+    }
+
+    button {
+        padding: 10px 16px;
+    }
+}

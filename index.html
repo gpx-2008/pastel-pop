@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pastel Pop 🎀</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game-container">
+
+        <!-- Game Header -->
+        <header class="game-header">
+            <h1>🎀 Pastel Pop</h1>
+            <p>A little game, a little magic!</p>
+        </header>
+
+        <!-- Scoreboard -->
+        <section class="scoreboard">
+
+            <div class="stat">
+                <span>⭐ SCORE</span>
+                <strong id="score">0</strong>
+            </div>
+
+            <div class="stat">
+                <span>💗 LIVES</span>
+                <strong id="lives">3</strong>
+            </div>
+
+            <div class="stat">
+                <span>🌷 LEVEL</span>
+                <strong id="level">1</strong>
+            </div>
+
+        </section>
+
+        <!-- Game Area -->
+        <main class="game-area">
+
+            <canvas id="gameCanvas" width="800" height="500">
+                Your browser does not support Canvas.
+            </canvas>
+
+            <!-- Start Screen -->
+            <div class="overlay" id="startScreen">
+                <div class="overlay-card">
+                    <h2>Welcome to Pastel Pop! 🌸</h2>
+                    <p>Break the bricks and collect the stars!</p>
+                    <button id="startButton">Let's Play ✨</button>
+                    <p class="instructions">
+                        Move using ← → or A / D keys
+                    </p>
+                </div>
+            </div>
+
+            <!-- Pause Screen -->
+            <div class="overlay hidden" id="pauseScreen">
+                <div class="overlay-card">
+                    <h2>Taking a little break? ☁️</h2>
+                    <button id="resumeButton">Resume 💗</button>
+                </div>
+            </div>
+
+            <!-- End Screen -->
+            <div class="overlay hidden" id="endScreen">
+                <div class="overlay-card">
+                    <h2 id="endTitle">Game Over!</h2>
+                    <p id="finalScore">Your score: 0</p>
+                    <button id="restartButton">Play Again 🎀</button>
+                </div>
+            </div>
+
+        </main>
+
+         <section class="controls">
+             <button id="pauseButton">⏸ Pause</button>
+             <button id="soundButton">🔊 Sound On</button>
+             <button id="musicButton">🎵 Music On</button>
+         </section>
+
+        <footer>
+            Made with 💗 and a little bit of JavaScript
+        </footer>
+
+    </div>
+
+    <script src="game.js"></script>
+
+</body>
+</html>
